@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/mango-tree-event.schema.json",
+  "title": "Mango Tree Event",
+  "description": "Append-only operational event attached to a Tree Passport record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "tree_id",
+    "event_type",
+    "event_time",
+    "source",
+    "payload"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tree_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_-]+-R[0-9]{3}-T[0-9]{4}$"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "inspection",
+        "pruning",
+        "spray",
+        "irrigation_issue",
+        "fertigation",
+        "harvest_note",
+        "phenology_note",
+        "model_observation",
+        "status_change"
+      ]
+    },
+    "event_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_type"],
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": ["human", "model", "sensor", "import", "synthetic_example"]
+        },
+        "source_id": {
+          "type": ["string", "null"]
+        },
+        "confidence": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "payload": {
+      "type": "object",
+      "description": "Event-specific structured data. Keep keys stable and documented in the paper appendix."
+    },
+    "notes": {
+      "type": "string",
+      "default": ""
+    }
+  }
+}

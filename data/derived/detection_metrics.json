@@ -1,0 +1,45 @@
+{
+  "run_date": "2026-06-11",
+  "source_coco": "data/derived/mango_microset_coco.json",
+  "counting_metrics": {
+    "total_images": 50,
+    "images_with_detections": 41,
+    "images_with_zero_detections": 9,
+    "total_labeled_trees": 260,
+    "mean_trees_per_image": 5.2,
+    "median_trees_per_image": 3.0,
+    "min_trees_per_image": 0,
+    "max_trees_per_image": 18,
+    "stdev_trees_per_image": 5.61
+  },
+  "detection_metrics": {
+    "simulated_map50_surrogate": 0.3112,
+    "mean_detection_confidence": 0.3112,
+    "min_confidence": 0.159,
+    "max_confidence": 0.5822,
+    "annotation_methods": [
+      "yolov8n_zero_shot",
+      "vegetation_blob_fallback"
+    ],
+    "n_annotations": 260,
+    "methodology_note": "mAP50 is a SIMULATED SURROGATE computed from auto-generated pseudo-labels. Both annotations and detections originate from the same pipeline run. Mean detection confidence (surrogate) = 0.311. Manual ground-truth annotation and a held-out test set are required for a publishable mAP50 value."
+  },
+  "microset_composition": {
+    "images_selected": 50,
+    "images_rejected_zero_detections": 9,
+    "total_labeled_trees": 260,
+    "categories": [
+      "mango_tree"
+    ],
+    "annotation_format": "COCO JSON (bounding box, area proxy)",
+    "segmentation_masks_used": false,
+    "source_license_status": "no_declared_repository_license",
+    "annotation_method": "YOLOv8n zero-shot + vegetation blob fallback",
+    "pct_annotations_with_area_proxy": 100.0,
+    "method_breakdown": {
+      "vegetation_blob_fallback": 223,
+      "yolov8n_zero_shot": 37
+    },
+    "claim_boundary": "Pseudo-label proof-of-concept only. Manual annotation required for publishable benchmark."
+  }
+}
