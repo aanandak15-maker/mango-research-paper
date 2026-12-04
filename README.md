@@ -3,9 +3,11 @@
 [![Pipeline Status](https://img.shields.io/badge/Pipeline-Verified-success.svg)](scripts/validate_package.sh)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
-This repository contains the complete reproducible research package, processing scripts, decision-support schemas, and sensitivity simulation results for the paper:
+This repository contains the research package, processing scripts, decision-support schemas, and irrigation sensitivity results for the [Tree Passport preprint on Zenodo](https://doi.org/10.5281/zenodo.24845231).
 
-**"Tree Passport: A Reproducible Exception-Based Digital Twin Architecture for Mango Orchards Using Remote Sensing Tree Mapping and FAO-56 Irrigation Simulation"**
+## Cite the preprint
+
+Anand. (2026). *Tree Passport: A Methods Framework for Per-Tree Mango Orchard Digitalization Using Remote Sensing Tree Mapping and FAO-56 Irrigation Simulation*. Zenodo. [doi:10.5281/zenodo.24845231](https://doi.org/10.5281/zenodo.24845231)
 
 ---
 
